@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223458013207",
+    "project_id": "crudoperation-b7027",
+    "storage_bucket": "crudoperation-b7027.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223458013207:android:7c673011fa59807d6eec52",
+        "android_client_info": {
+          "package_name": "com.app.ai_assistant.practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtraJTI5W1dFBN3nD-RID6pcWFMVdSAC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
